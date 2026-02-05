@@ -47,6 +47,7 @@ function renderTodoList(todos){
 
 function renderForm(){
   //This function renders the form that'll be attached to mainEl
+  clearMain();
   const section = document.createElement("section");
   section.className = "todo-form";
 
