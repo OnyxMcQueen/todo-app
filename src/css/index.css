@@ -1,0 +1,97 @@
+/* 1. Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Root variables */
+:root {
+  --bg: #f9f9f9;
+  --text: #222;
+  --accent: #4f46e5;
+  --border: #ddd;
+  --font-main: system-ui, sans-serif;
+}
+
+/* 3. Base typography */
+body {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* 4. App layout */
+#app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 5. Main  */
+
+main {
+  padding: 2rem 0;
+  flex-grow: 1;
+}
+
+/* 6. Header / footer  */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+
+  border-top: 1px solid var(--border);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 0.85rem;
+  color: #666;
+}
+
+footer span {
+  opacity: 0.7;
+}
+
+
+/* 7. Add To-Do Button */
+#add-todo-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+
+  background-color: var(--accent);
+  color: white;
+  border: none;
+
+  font-weight: 500;
+}
+
+#add-todo-btn:hover {
+  opacity: 0.9;
+}
+
+#add-todo-btn:active {
+  transform: scale(0.98);
+}
