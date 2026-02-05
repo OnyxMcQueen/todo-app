@@ -35,7 +35,7 @@ function renderTodoList(todos){
           <span class="todo-text">${text}</span>
 
           <div class="todo-actions">
-            <button type="button">Delete</button>
+            <button class="todo-delete" type="button">Delete</button>
           </div>
         </div>`
 
