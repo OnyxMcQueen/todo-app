@@ -1,4 +1,4 @@
-const todos = [];
+let todos = [];
 
 function getTodos(){
   return [...todos];
@@ -32,9 +32,14 @@ function toggleTodoCompleted(id){
   }
 }
 
+function setTodos(todosFromStorage){
+  todos = todosFromStorage;
+}
+
 export {
   getTodos,
   addTodo,
   removeTodo,
-  toggleTodoCompleted
+  toggleTodoCompleted,
+  setTodos
 }
