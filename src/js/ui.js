@@ -1,3 +1,5 @@
+import "../css/ui.css";
+
 const mainEl = document.querySelector("#view");
 
 function clearMain(){
